@@ -38,3 +38,11 @@ Follow the architecture in [app-architecture-design.md](./app-architecture-desig
   implemented in `src/data/local/` or `src/data/supabase/`.
 - Every company-owned table/model carries `company_id` directly — see §3 of the
   architecture doc before adding new entities.
+
+## Architecture Decision Records
+
+Significant architectural decisions — the kind that are hard to reverse, or
+likely to get questioned later — are recorded as ADRs in
+[`docs/adr/`](./docs/adr/README.md). If your PR makes a decision like that,
+add an ADR alongside it rather than only explaining it in the PR
+description; PR descriptions don't survive the way the repository does.
