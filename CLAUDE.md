@@ -40,7 +40,14 @@ app-architecture-design.md §2 for the full rationale.
 
 ## Current stage
 
-Project structure only — no application code yet. Do not scaffold framework
-boilerplate (e.g. `create-expo-app` output) without checking in first, since
-the exact entry-point wiring (`src/app/App.tsx` vs. a generated root) needs a
-deliberate decision, not a default.
+**Phase 0 complete: development environment only.** The Expo app shell
+(`index.ts` → `src/app/App.tsx`, wrapped in the shared `ErrorBoundary`),
+TypeScript + path aliases, ESLint/Prettier, Jest, and CI are set up and
+verified on Android/iOS/Web bundling. See
+[CODE_STANDARDS.md](./CODE_STANDARDS.md) for naming, folder, repository
+pattern, error handling, logging, and testing conventions.
+
+No business features exist yet — no auth, database, repository
+implementations, assets, reports, manuals, faults, AI, PDF generation, or QR
+scanning. Do not add any of these without confirming scope first; Phase 0 is
+deliberately just the shell everything else builds on.

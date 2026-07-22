@@ -1,0 +1,16 @@
+node_modules/
+.expo/
+dist/
+web-build/
+coverage/
+package-lock.json
+.claude/
+
+# Pre-existing approved docs — excluded so tooling setup doesn't reformat content
+# that's already been reviewed. Revisit this list if/when we want prose formatted too.
+README.md
+CHANGELOG.md
+CLAUDE.md
+CONTRIBUTING.md
+PRD.md
+app-architecture-design.md
