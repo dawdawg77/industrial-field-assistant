@@ -38,6 +38,16 @@ app-architecture-design.md §2 for the full rationale.
 - `develop` is the integration branch; all feature branches are created from it.
 - See [CONTRIBUTING.md](./CONTRIBUTING.md) for the full workflow.
 
+## Architecture Decision Records
+
+Significant, hard-to-reverse architectural decisions are recorded in
+[`docs/adr/`](./docs/adr/README.md) — see
+[ADR-0001](./docs/adr/0001-core-application-architecture.md) for why Expo
+React Native, the repository pattern, offline-first, and isolating business
+logic from UI were chosen. When making a decision of that weight, write a
+new ADR rather than only explaining it in a commit message or PR
+description.
+
 ## Current stage
 
 Project structure only — no application code yet. Do not scaffold framework
